@@ -21,8 +21,7 @@ public record ApplicationRequest(
         @Size(max = 50)
         String source,
 
-        @NotBlank(message="please set remote flag")
-        boolean remoteFlag,
+        Boolean remoteFlag,
 
         @Size(max = 50)
         String location,
